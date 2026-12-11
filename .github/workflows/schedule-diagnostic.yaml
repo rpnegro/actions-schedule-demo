@@ -1,0 +1,13 @@
+name: Schedule diagnostic
+
+on:
+  schedule:
+    - cron: '7-57/10 * * * *'
+
+permissions: {}
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello world at $(date -u +%FT%TZ)"
